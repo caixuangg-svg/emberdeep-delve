@@ -1,15 +1,15 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
-//
-// Serve it locally with `node serve.ts`, then open http://localhost:8080.
-// Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
+// Emberdeep Delve (烬渊探险): a 2D canvas top-down dungeon crawler.
+// You descend three randomly laid-out floors, fighting five kinds of
+// monsters, opening chests, dodging traps, spending loot in the shop,
+// resting at the healing spring, and upgrading three weapons on the way
+// down to the Boss, the Molten Colossus (熔核巨像). A HUD tracks health,
+// gold and progress, and WebAudio supplies the sound effects and music.
+// This entrypoint only packages the finished game for judging: it copies
+// game/ and screenshots/ from beside this file into the output folder and
+// writes dossier.json there using the vendored make.fun library.
+// Start the local server with `node serve.ts` and open the address it
+// prints (http://localhost:8080 by default). Outside the grader's
+// container, point MAKEFUN_OUTPUT_DIR at a folder of your choice:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
